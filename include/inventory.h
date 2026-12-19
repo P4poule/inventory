@@ -1,9 +1,9 @@
-#include "prix.h"
-
+#ifndef INVENTORY_H
+#define INVENTORY_H
+#include "object.h"
 
 typedef struct {
-	char nom[16];         // Nom avec une limite de 16 caractères
-	char description[32]; // Description de 32 caractères
-	int  nbStock;         // Nombre du produit en stock
-	Prix prix;            // Prix
+	Object objet[100];
 } Inventory;
+
+#endif
